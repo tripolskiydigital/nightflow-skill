@@ -21,15 +21,15 @@
 Как плагин:
 
 ```
-/plugin marketplace add <владелец>/<репозиторий>
+/plugin marketplace add tripolskiydigital/nightflow-skill
 /plugin install nightflow@nightflow
 ```
 
 Или вручную — скопировать папку скилла:
 
 ```bash
-git clone https://github.com/<владелец>/<репозиторий>.git
-cp -r <репозиторий>/skills/nightflow ~/.claude/skills/
+git clone https://github.com/tripolskiydigital/nightflow-skill.git
+cp -r nightflow-skill/skills/nightflow ~/.claude/skills/
 ```
 
 ## Первый запуск
