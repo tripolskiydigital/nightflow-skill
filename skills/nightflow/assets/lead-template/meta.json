@@ -1,0 +1,24 @@
+{
+  "date": "",
+  "niche": "",
+  "slug": "",
+  "company": "",
+  "old_domain": "",
+  "search_query": "",
+  "cms": "",
+  "outdated_score": null,
+  "contacts": {
+    "phones": [],
+    "email": "",
+    "whatsapp": "",
+    "telegram": "",
+    "socials": [],
+    "address": ""
+  },
+  "demo_url": "",
+  "audit_url": "",
+  "deploy_ref": "",
+  "top_problems": [],
+  "status": "Ждёт проверки",
+  "notes": ""
+}

@@ -1,0 +1,7 @@
+{
+  "name": "nightflow",
+  "version": "1.0.0",
+  "description": "Лиды на редизайн из Яндекс.Директа: сбор сайтов из рекламы, фильтр устаревших, аудит конверсии и 152-ФЗ, демо редизайна на Next.js, черновик письма, таблица лидов.",
+  "author": { "name": "Tripolskiy Studio" },
+  "keywords": ["yandex-direct", "redesign", "audit", "152-fz", "leads", "nextjs"]
+}

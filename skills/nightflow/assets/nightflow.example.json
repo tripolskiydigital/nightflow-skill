@@ -1,0 +1,14 @@
+{
+  "studio": "<Название студии>",
+  "signature": "<Имя, студия, телефон или Telegram для подписи письма>",
+  "city": "Москва",
+  "lr": 213,
+  "stage_origin": "",
+  "deploy": "none",
+  "deploy_notes": "",
+  "stage_branch": "stage/leads",
+  "sheet_id": "",
+  "min_score": 7,
+  "max_per_niche": 2,
+  "niches": ["legal", "construction", "renovation", "beauty", "dental", "vet"]
+}

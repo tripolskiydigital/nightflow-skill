@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Аудит сайта [КОМПАНИЯ]</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="audit.css">
+<!-- Цвета бренда клиента: переопредели --ink, --brand, --orange (акцент), --on-accent, --paper, --sand -->
+<style>:root{}</style>
+</head>
+<body>
+<div class="plaque">Демо-концепция от {{STUDIO}}</div>
+
+<section><div class="wrap">
+  <p style="margin:0 0 10px;color:var(--brand);font-weight:600">Аудит сайта [ДОМЕН] · [ДАТА]</p>
+  <h1>[ГЛАВНЫЙ ВЫВОД ОДНОЙ ФРАЗОЙ]</h1>
+  <p class="lead">Мы увидели вашу рекламу по запросу «[ЗАПРОС]» и посмотрели сайт глазами человека, который пришёл с этой рекламы. [СЛОВА ПРО СИЛЬНУЮ СТОРОНУ КЛИЕНТА И СУТЬ.]</p>
+  <div class="row"><a class="btn" href="../">Открыть демо редизайна</a><a class="btn ghost" href="#calc">Посчитать на своих числах</a><a class="btn ghost" href="#pd">Персональные данные</a></div>
+  <div class="stats">
+    <div class="stat"><b>[ЧИСЛО]</b><span>[что измерено и как]</span></div>
+  </div>
+  <div class="note"><b>Что уже хорошо.</b> [Реальные сильные стороны.]</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2>Что мешает заявкам</h2>
+  <div class="filter" role="group" aria-label="Фильтр по серьёзности">
+    <button data-f="all" aria-pressed="true">Все</button><button data-f="c" aria-pressed="false">Критично</button><button data-f="h" aria-pressed="false">Важно</button><button data-f="m" aria-pressed="false">Стоит поправить</button>
+  </div>
+
+  <!-- Повтори блок на каждую находку, 5–6 штук. data-s: c, h или m; у tag тот же класс. Первая открыта. -->
+  <details class="f" data-s="c" open>
+    <summary><span class="n">1</span><span><span class="tag c">Критично</span><h3>[КОНКРЕТНАЯ НАХОДКА С ЧИСЛОМ]</h3></span><span class="mark" aria-hidden="true">+</span></summary>
+    <div class="body">
+      <p>[Что найдено, измеренные значения.]</p>
+      <div class="shots">
+        <figure><img src="shots/d-home.jpg" alt="[что на снимке]" width="1440" height="900" loading="lazy"><figcaption><b>Было, 1440 px.</b> [Подпись.]</figcaption></figure>
+        <figure class="ph"><img src="shots/m-home.jpg" alt="[что на снимке]" width="390" height="844" loading="lazy"><figcaption><b>Было, 390 px.</b> [Подпись.]</figcaption></figure>
+      </div>
+      <h4>Чем грозит в деньгах</h4>
+      <p class="money">[Механика потери.] Оценка: каждый такой 1% кликов стоит <b data-one>1 200</b> ₽ в месяц (клики × цена клика × 1%, значения примерные, <a href="#calc">подставьте свои</a>).</p>
+      <h4>Как исправлено в демо</h4>
+      <p>[Что сделано.] <a href="../#[якорь]">Посмотреть в демо</a></p>
+    </div>
+  </details>
+</div></section>
+
+<section id="calc" style="padding-top:0"><div class="wrap">
+  <h2>Калькулятор на ваших числах</h2>
+  <p class="lead">Данных о вашем трафике и бюджете у нас нет. Все значения ниже примерные: это предположения, а не статистика. Подставьте свои.</p>
+  <div class="calc">
+    <div class="fields">
+      <label>Кликов из рекламы в месяц, предположение<input type="number" min="0" id="c-clicks" value="1000"></label>
+      <label>Средняя цена клика, ₽, предположение<input type="number" min="0" id="c-cpc" value="120"></label>
+      <label>Доля кликов, которые уходят из-за сайта, %, предположение<input type="number" min="0" max="100" id="c-lost" value="20"></label>
+      <label>Доля обращений сейчас, %, предположение<input type="number" min="0" max="100" step="0.1" id="c-before" value="3"></label>
+      <label>Доля обращений после правок, %, предположение<input type="number" min="0" max="100" step="0.1" id="c-after" value="5"></label>
+      <label>Доля обращений, дошедших до визита, %, предположение<input type="number" min="0" max="100" id="c-show" value="60"></label>
+      <label>Средний чек, ₽, предположение<input type="number" min="0" id="c-check" value="6000"></label>
+    </div>
+    <div class="out">
+      <dl>
+        <dt>Бюджет на клики, ₽ в месяц</dt><dd id="o-budget">0</dd>
+        <dt>Оценка стоимости кликов, уходящих из-за сайта, ₽ в месяц</dt><dd id="o-lost">0</dd>
+        <dt>Оценка дополнительных обращений в месяц</dt><dd id="o-leads">0</dd>
+        <dt>Оценка дополнительной выручки, ₽ в месяц</dt><dd id="o-rev">0</dd>
+      </dl>
+      <small>Формулы: клики × цена клика; бюджет × доля ухода; клики × (доля после − доля сейчас); обращения × доля визитов × средний чек. Это оценка на примерных значениях, а не прогноз.</small>
+    </div>
+  </div>
+</div></section>
+
+<section id="pd" class="pd"><div class="wrap">
+  <h2>Персональные данные и 152-ФЗ</h2>
+  <p class="lead">Девять пунктов, которые можно проверить снаружи. Это внешняя проверка сайта, а не юридическое заключение: что найдено, какая норма к этому относится и что стоит проверить с юристом.</p>
+  <div class="note" style="background:var(--paper)"><b>Дата и время проверки:</b> [ДАТА, ВРЕМЯ по Москве]. Формы не заполняли и не отправляли, смотрели страницы, код и сетевые запросы на чистом профиле браузера.</div>
+  <div class="tbl"><table>
+    <thead><tr><th>#</th><th>Пункт</th><th>Статус</th><th>Коротко</th></tr></thead>
+    <tbody>
+      <!-- Статус: st ok «Есть», st part «Частично», st part «Нет», st un «Не удалось проверить» -->
+      <tr><td>1</td><td>Политика обработки ПДн</td><td class="st">[СТАТУС]</td><td>[Факт]</td></tr>
+      <tr><td>2</td><td>Согласие в каждой форме</td><td class="st">[СТАТУС]</td><td>[Факт]</td></tr>
+      <tr><td>3</td><td>Согласие отдельным документом</td><td class="st">[СТАТУС]</td><td>[Факт]</td></tr>
+      <tr><td>4</td><td>Данные о здоровье</td><td class="st">[СТАТУС]</td><td>[Факт]</td></tr>
+      <tr><td>5</td><td>Cookie и счётчики</td><td class="st">[СТАТУС]</td><td>[Факт, зона риска]</td></tr>
+      <tr><td>6</td><td>Иностранные сервисы</td><td class="st">[СТАТУС]</td><td>[Факт]</td></tr>
+      <tr><td>7</td><td>Защита передачи</td><td class="st">[СТАТУС]</td><td>[Факт]</td></tr>
+      <tr><td>8</td><td>Реестр операторов Роскомнадзора</td><td class="st">[СТАТУС]</td><td>[Проверено по ИНН / не удалось проверить: причина]</td></tr>
+      <tr><td>9</td><td>Реквизиты и лицензия</td><td class="st">[СТАТУС]</td><td>[Факт]</td></tr>
+    </tbody>
+  </table></div>
+
+  <!-- На каждый «Нет» и «Частично» такой блок -->
+  <div class="pditem">
+    <h3>[Пункт]: [что найдено]</h3>
+    <p>[Факт, скриншот или фрагмент кода в pre, норма.]</p>
+    <p><b>Что с этим делать:</b> [Спокойно, что проверить с юристом.]</p>
+    <p><b>Как в демо:</b> [Как закрыто.]</p>
+  </div>
+
+  <h3 style="margin-top:32px">Что предусматривает статья 13.11 КоАП для юрлиц</h3>
+  <div class="tbl"><table class="fine">
+    <thead><tr><th>Состав</th><th>Штраф</th></tr></thead>
+    <tbody>
+      <tr><td>Обработка без письменного согласия, где оно требуется, или с нарушением требований к его составу</td><td>300–700 тыс. ₽, повторно 1–1,5 млн ₽</td></tr>
+      <tr><td>Не опубликована политика или нет доступа к ней</td><td>30–60 тыс. ₽</td></tr>
+      <tr><td>Не подано или подано с опозданием уведомление в Роскомнадзор</td><td>100–300 тыс. ₽</td></tr>
+    </tbody>
+  </table></div>
+  <p style="font-size:14px;color:var(--muted)">По редакции на [МЕСЯЦ ГОД], юрист сверит актуальные суммы.</p>
+  <p>Демо показывает, как устроены формы и документы. Юридические тексты и уведомление Роскомнадзора остаются за клиентом и его юристом. <a href="../privacy/">Образец политики</a>, <a href="../consent/">образец согласия</a>.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>С чего начать</h2>
+  <p class="lead">[2–3 фразы: что можно поправить быстро, что требует переработки.]</p>
+  <div class="row"><a class="btn" href="../">Открыть демо</a></div>
+</div></section>
+
+<footer><div class="wrap">Подготовила {{STUDIO}}, [ДАТА]. Данные о сайте получены только чтением публичных страниц. Цифры в рублях являются оценками на примерных значениях.</div></footer>
+<script src="audit.js"></script>
+</body>
+</html>

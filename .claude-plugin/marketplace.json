@@ -1,0 +1,11 @@
+{
+  "name": "nightflow",
+  "owner": { "name": "Tripolskiy Studio" },
+  "plugins": [
+    {
+      "name": "nightflow",
+      "source": "./",
+      "description": "Лиды на редизайн из Яндекс.Директа: аудит, 152-ФЗ, демо, письмо."
+    }
+  ]
+}

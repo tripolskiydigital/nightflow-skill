@@ -1,0 +1,8 @@
+{
+  "name": "nightflow-scripts",
+  "private": true,
+  "description": "Замеры и проверка лидов: факты, снимки, скорость, проверка демо",
+  "dependencies": {
+    "playwright-core": "1.64.1"
+  }
+}
